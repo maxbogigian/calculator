@@ -10,7 +10,7 @@ body {
     width: 55vh;
     height: 70vh;
     display: flex;
-    align-items: flex-end;
+    flex-direction: column;
     outline: 2px solid black;
     background-color: white;
     justify-content: space-between;
@@ -29,7 +29,7 @@ body {
     height: 13.33vh;
     display: flex;
     justify-content: center;
-    color: white;
+    color: rgba(255, 255, 255, 0.712);
     background-color: grey;
     outline: 2px solid black;
     font-family: sans-serif;
@@ -42,6 +42,7 @@ body {
     justify-content: flex-start;
     width: 15vh;
     height: 40.3vh;
+    background: rgb(223, 212, 212);
 }
 
 .op {
@@ -51,4 +52,40 @@ body {
     width: 100%;
     flex: 1;
     border-top: 2px solid black;
+    border-left: 2px solid black;;
+}
+
+.screen {
+    border: 1px solid black;
+    width: 40vh;
+    height: 20vh;
+    background-color: rgba(101, 150, 101, 0.678);
+    margin-right: 3vh;
+}
+
+.bottom {
+    display: flex;
+    flex: 1;
+    align-items: flex-end;
+}
+
+.top {
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.658);
+
+}
+
+.clear {
+     background-color: rgba(0, 0, 0,);
+    padding: 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border: 2px solid rgba(255, 0, 0, 0.774);
+    color: rgba(255, 255, 255, 0.705);
+}
+
+.clear:hover, .number:hover, .op:hover {
+    cursor: pointer;
 }
